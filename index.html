@@ -1,1 +1,210 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Friends | V's Birthday Project</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #100b1c;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      padding: 22px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #1c1230;
+      border-bottom: 1px solid #493267;
+    }
+
+    .logo {
+      color: #d6b5ff;
+      font-size: 23px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: #ddd0ee;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 90px 20px;
+      background: linear-gradient(145deg, #281747, #100b1c);
+    }
+
+    .tag {
+      color: #d6b5ff;
+      letter-spacing: 3px;
+      font-size: 12px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 68px);
+      margin-bottom: 18px;
+    }
+
+    h1 span {
+      color: #c49aff;
+    }
+
+    .hero p {
+      color: #c9bdd9;
+      max-width: 540px;
+      margin: 0 auto 30px;
+      line-height: 1.7;
+    }
+
+    .button {
+      display: inline-block;
+      background: #a879e8;
+      color: #160d25;
+      padding: 14px 27px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 55px 7%;
+    }
+
+    .section h2 {
+      color: #d6b5ff;
+      margin-bottom: 12px;
+      font-size: 27px;
+    }
+
+    .section p {
+      color: #c9bdd9;
+      line-height: 1.7;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background: #211633;
+      border: 1px solid #493267;
+      border-radius: 15px;
+      padding: 25px;
+    }
+
+    .card h3 {
+      color: #d6b5ff;
+      margin-bottom: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px;
+      color: #9888aa;
+      background: #1c1230;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 17px;
+      }
+
+      nav a {
+        margin: 0 7px;
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 70px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">TEAM FRIENDS</div>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#missoes">Missões</a>
+      <a href="#ranking">Ranking</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="tag">V'S BIRTHDAY PROJECT</div>
+
+      <h1>One team.<br><span>One purple heart.</span></h1>
+
+      <p>
+        Juntos pelo nosso objetivo, unidos pelo nosso amor.
+        Bem-vindos ao Team Friends!
+      </p>
+
+      <a class="button" href="#missoes">Conheça o projeto</a>
+    </section>
+
+    <section class="section" id="missoes">
+      <h2>Daily Missions</h2>
+      <p>
+        Cada dia é uma nova oportunidade de participar,
+        colaborar e fazer parte do nosso projeto.
+      </p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>🎧 Streaming</h3>
+          <p>Confira as atividades e os objetivos musicais do dia.</p>
+        </div>
+
+        <div class="card">
+          <h3>💜 Social Missions</h3>
+          <p>Ajude a divulgar o projeto e espalhar nosso apoio.</p>
+        </div>
+
+        <div class="card">
+          <h3>✨ Fun Missions</h3>
+          <p>Participe de jogos, quizzes e atividades especiais.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ranking">
+      <h2>Our Ranking</h2>
+      <p>
+        Em breve, teremos nosso ranking de participação,
+        conquistas e pontuação dos membros!
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    TEAM FRIENDS · Made with love and purple hearts 💜
+  </footer>
+
+</body>
+</html>
+
